@@ -1,0 +1,8 @@
+# Python 3.8.20. Select PyTorch and MMCV builds matching your CUDA runtime.
+torch==1.10.2
+torchvision==0.11.3
+mmcv==2.0.0
+mmengine==0.10.7
+mmsegmentation==1.2.2
+numpy
+Pillow

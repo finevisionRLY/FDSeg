@@ -1,0 +1,12 @@
+data/
+checkpoints/
+work_dirs/
+*.pth
+*.pt
+*.log
+__pycache__/
+*.pyc
+.env*
+.venv/
+.vscode/
+.idea/
